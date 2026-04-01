@@ -1,0 +1,14 @@
+fastapi[standard]
+uvicorn[standard]
+sqlalchemy
+sqlmodel
+pydantic>=2
+pydantic-settings
+PyJWT
+pwdlib[argon2]
+python-multipart
+httpx>=0.27,<0.28
+pytest
+pytest-asyncio
+aiosqlite
+cachetools
